@@ -43,7 +43,16 @@
     | logging | unknown |
     | swo | swo printf files |
 1. Middlewares.
-1. Sphinx.
+   - free RTOS related drivers & others
+1. Sphinx - documentation generator files. 
+   - static
+   - api
+   - .gitignore
+   - conf
+   - Doxyfile.in
+   - index 
+   - make 
+   - makefile   
 1. USB_DEVICE.
    - USB driver files 
 1. USB_HOST.
