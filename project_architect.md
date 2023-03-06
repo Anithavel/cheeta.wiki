@@ -21,6 +21,8 @@
          | USB | Drivers |
          | Utils | Drivers |
      - dumper 
+       - Analog.c -> Application functions (process) 
+       - Core.c -> Src, Inc
      - excavator 
      - gtruck 
      - loader 
@@ -33,7 +35,6 @@
    - unknown
 1. LCSGraphics.
     - Display
-       | Header | Header | Header |
        | ------ | ------ | ------ |
        | common | common_windows, common_images, common_font | common screens - admin window, communication window, display_common_screen_interface, display_device_information_window, display_device_setup, diagonastic_window, load_calibration_window, display_main |
        | Dumper | app_images, app_windows | application related images, application specific screens |
@@ -48,10 +49,10 @@
     - lv_config
       - display related configurations header file **Eg** default values of lvgl widgets
 1. LCSUtils.
-    | console | unknown |
+    | console | will update |
     | ------- | ------- |
-    | fsm | unknown |
-    | logging | unknown |
+    | fsm | will update |
+    | logging | will update |
     | swo | swo printf files |
 1. Middlewares.
    - free RTOS related drivers & others
