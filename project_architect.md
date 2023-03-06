@@ -6,26 +6,25 @@
 1. Drivers.
    - stm32f7 HAL Drivers 
 1. FATFS.
-   - App, Target - unknown
+   - App, Target - will update
 1. LCSApp.
      - common 
        - common settings - storing, validating, FRAM, Read and write of common screen variables
-         | Can | Driver file |
-         | --- | ----------- |
-         | Cli | C file to test Hardware peripherals through the UART |
-         | Display | Drivers |
-         | Fram | Drivers |
-         | RTC | Drivers |
-         | SDcard  | Drivers |
-         | Touch | Drivers |
-         | USB | Drivers |
-         | Utils | Drivers |
+       - Can - Driver file 
+       - Cli - C file to test Hardware peripherals through the UART 
+       - Display - Drivers 
+       - Fram - Drivers 
+       - RTC - Drivers
+       - SDcard - Drivers
+       - Touch - Drivers 
+       - USB - Drivers 
+       - Utils - Drivers
      - dumper 
-       - Analog.c -> Application functions (process) 
-       - Core.c -> Src, Inc
-       - metal.c -> Event based (number of events differ)
      - excavator 
      - gtruck 
+       - Analog.c -> Application functions (process) 
+       - Core.c -> Src, Inc ( main.c, controller specific C and header files )
+       - metal.c -> Event based (number of events differ)
        - wt_sensors - used only in gtruck
      - loader 
      - tripper 
@@ -46,7 +45,7 @@
        | tipper | app_images, app_windows | application related images, application specific screens |
     - lv_simulation
       - old design, code blocks project folder
-    - lvgl_Repository
+    - lvgl
       - lvgl driver files
     - lv_config
       - display related configurations header file **Eg** default values of lvgl widgets
