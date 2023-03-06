@@ -35,8 +35,8 @@
    - unknown
 1. LCSGraphics.
     - Display
-       | ------ | ------ | ------ |
        | common | common_windows, common_images, common_font | common screens - admin window, communication window, display_common_screen_interface, display_device_information_window, display_device_setup, diagonastic_window, load_calibration_window, display_main |
+       | ------ | ------ | ------ |
        | Dumper | app_images, app_windows | application related images, application specific screens |
        | excavator | app_images, app_windows | application related images, application specific screens |
        | gtruck | app_images, app_windows | application related images, application specific screens - display_app_setup_window, display_calibration_setup, display_images, display_main_window, display_menu_window, display_multi_language, display_pop_up_window, display_public_interface, display_setup_window, display_splash_window |  |
