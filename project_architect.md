@@ -16,29 +16,7 @@
 1. LCSBoot.
 1. LCSBsp.
 1. LCSGraphics.
-:::mermaid
-   graph TD
-    Creature <|-- Superman
-    Creature <|-- Vampire
-    Creature <|-- Diavolo
-    Creature: +int size
-    Creature: +int weight
-    Creature: +isBenign()
-    Creature: +power()
-    class Display{
-        +String currentName
-        +fly()
-        +heal()
-    }
-    class Vampire{
-        -int age
-        -canBite()
-    }
-    class Diavolo{
-        +bool is_serving
-        +heat()
-    }
-:::
+
 1. LCSUtils.
 1. Middlewares.
 1. Sphinx.
