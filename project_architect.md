@@ -25,7 +25,6 @@
        | Header | Header | Header |
        | ------ | ------ | ------ |
        | common | common_windows, common_images, common_font | common screens - admin window, communication window, display_common_screen_interface, display_device_information_window, display_device_setup, diagonastic_window, load_calibration_window, display_main |
-
        | Dumper | app_images, app_windows | application related images, application specific screens |
        | excavator | app_images, app_windows | application related images, application specific screens |
        | gtruck | app_images, app_windows | application related images, application specific screens |
