@@ -24,7 +24,7 @@
     - Display
        | Header | Header | Header |
        | ------ | ------ | ------ |
-       | common | common_windows, common_images, common_font |
+       | common | common_windows, common_images, common_font | common screens** Eg** 1. admin window 1. communication window |
        | Dumper | app_images, app_windows | application related images, application specific screens |
        | excavator | app_images, app_windows | application related images, application specific screens |
        | gtruck | app_images, app_windows | application related images, application specific screens |
