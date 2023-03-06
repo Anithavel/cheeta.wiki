@@ -4,7 +4,9 @@
 1. .devcontainer.
 1. .vscode.
 1. Drivers.
+   - stm32f7 HAL Drivers 
 1. FATFS.
+   - python file -> to test through UART
 1. LCSApp.
      - common 
      - dumper 
