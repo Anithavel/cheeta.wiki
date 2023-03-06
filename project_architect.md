@@ -33,6 +33,7 @@
       - display related configurations header file **Eg** default values of lvgl widgets
 1. LCSUtils.
     | console | unknown |
+    | ------- | ------- |
     | fsm | unknown |
     | logging | unknown |
     | swo | swo printf files |
