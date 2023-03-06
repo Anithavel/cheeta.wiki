@@ -26,6 +26,7 @@
        | loader | app_images, app_windows |
        | tipper | app_images, app_windows |
     - lv_simulation
+      - old design, code blocks project folder
     - lvgl_Repository
     - lv_config
 1. LCSUtils.
