@@ -20,7 +20,7 @@
        | Header | Header |
        | ------ | ------ |
        | common | common_windows |
-                | -------------- |
+       |  ------| | -------------- |
                 | common_images  |
                 | common_font |
                   
