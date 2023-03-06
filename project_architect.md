@@ -28,7 +28,9 @@
     - lv_simulation
       - old design, code blocks project folder
     - lvgl_Repository
+      - lvgl driver files
     - lv_config
+      - display related configurations header file **Eg** default values of lvgl widgets
 1. LCSUtils.
 1. Middlewares.
 1. Sphinx.
