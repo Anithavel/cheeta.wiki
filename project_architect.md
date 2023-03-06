@@ -32,6 +32,10 @@
     - lv_config
       - display related configurations header file **Eg** default values of lvgl widgets
 1. LCSUtils.
+    | console | unknown |
+    | fsm | unknown |
+    | logging | unknown |
+    | swo | swo printf files |
 1. Middlewares.
 1. Sphinx.
 1. USB_DEVICE.
