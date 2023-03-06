@@ -16,7 +16,10 @@
 1. LCSBoot.
 1. LCSBsp.
 1. LCSGraphics.
-
+    - Display
+    - lv_simulation
+    - lvgl_Repository
+    - lv_config
 1. LCSUtils.
 1. Middlewares.
 1. Sphinx.
