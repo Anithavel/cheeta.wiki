@@ -22,16 +22,16 @@
      - dumper 
      - excavator 
      - gtruck 
-       - Analog.c -> Application functions (process) 
+       - Analog.c -> Application functions (weight calculation functions, application logic, FRAM read & write)
        - Core.c -> Src, Inc ( main.c, controller specific C and header files )
        - metal.c -> Event based (number of events differ)
        - wt_sensors - used only in gtruck
      - loader 
-     - tripper 
+     - tipper 
 1. LCSAte/gpio.
    - python file -> to test through UART
 1. LCSBoot.
-   - Bootloader
+   - Bootloader (copies hex file from USB into flash)
 1. LCSBsp.
    - will update
 1. LCSGraphics.
@@ -44,18 +44,18 @@
        | loader | app_images, app_windows | application related images, application specific screens |
        | tipper | app_images, app_windows | application related images, application specific screens |
     - lv_simulation
-      - old design, code blocks project folder
+      - code blocks project (graphic simulation) folder
     - lvgl
       - lvgl driver files
     - lv_config
-      - display related configurations header file **Eg** default values of lvgl widgets
+      - display related configurations header file. **Eg:** default values of lvgl widgets.
 1. LCSUtils.
     - console - will update
     - fsm - will update 
     - logging - will update
     - swo - swo printf files
 1. Middlewares.
-   - free RTOS related drivers & others
+   - Baremetal concepts used (RTOS not used)
 1. Sphinx - documentation generator files. 
    - static
    - api
