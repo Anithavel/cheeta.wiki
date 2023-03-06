@@ -6,7 +6,7 @@
 1. Drivers.
    - stm32f7 HAL Drivers 
 1. FATFS.
-   - python file -> to test through UART
+   - App, Target - unknown
 1. LCSApp.
      - common 
      - dumper 
@@ -15,8 +15,11 @@
      - loader 
      - tripper 
 1. LCSAte/gpio.
+   - python file -> to test through UART
 1. LCSBoot.
+   - Bootloader
 1. LCSBsp.
+   - unknown
 1. LCSGraphics.
     - Display
        | Header | Header |
