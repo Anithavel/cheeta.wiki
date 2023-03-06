@@ -19,10 +19,12 @@
     - Display
        | Header | Header |
        | ------ | ------ |
-       | common | * common_windows  
-                  * common_images  
-                  * common_font |
-                  
+       | common | common_windows, common_images, common_font |
+       | Dumper | app_images | app_windows |
+       | excavator | app_images | app_windows |
+       | gtruck | app_images | app_windows |
+       | loader | app_images | app_windows |
+       | tipper | app_images | app_windows |
     - lv_simulation
     - lvgl_Repository
     - lv_config
