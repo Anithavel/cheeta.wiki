@@ -22,14 +22,14 @@
    - unknown
 1. LCSGraphics.
     - Display
-       | Header | Header |
-       | ------ | ------ |
+       | Header | Header | Header |
+       | ------ | ------ | ------ |
        | common | common_windows, common_images, common_font |
-       | Dumper | app_images, app_windows |
-       | excavator | app_images, app_windows |
-       | gtruck | app_images, app_windows |
-       | loader | app_images, app_windows |
-       | tipper | app_images, app_windows |
+       | Dumper | app_images, app_windows | application related images, application specific screens |
+       | excavator | app_images, app_windows | application related images, application specific screens |
+       | gtruck | app_images, app_windows | application related images, application specific screens |
+       | loader | app_images, app_windows | application related images, application specific screens |
+       | tipper | app_images, app_windows | application related images, application specific screens |
     - lv_simulation
       - old design, code blocks project folder
     - lvgl_Repository
