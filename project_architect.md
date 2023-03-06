@@ -40,4 +40,6 @@
 1. Middlewares.
 1. Sphinx.
 1. USB_DEVICE.
+   - USB driver files 
 1. USB_HOST.
+   - - USB driver files
