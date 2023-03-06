@@ -10,6 +10,16 @@
 1. LCSApp.
      - common 
        - common settings - storing, validating, FRAM, Read and write of common screen variables
+         | Can | Driver file |
+         | --- | ----------- |
+         | Cli | C file to test Hardware peripherals through the UART |
+         | Display | Drivers |
+         | Fram | Drivers |
+         | RTC | Drivers |
+         | SDcard  | Drivers |
+         | Touch | Drivers |
+         | USB | Drivers |
+         | Utils | Drivers |
      - dumper 
      - excavator 
      - gtruck 
