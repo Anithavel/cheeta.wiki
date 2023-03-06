@@ -23,8 +23,10 @@
      - dumper 
        - Analog.c -> Application functions (process) 
        - Core.c -> Src, Inc
+       - metal.c -> Event based (number of events differ)
      - excavator 
      - gtruck 
+       - wt_sensors - used only in gtruck
      - loader 
      - tripper 
 1. LCSAte/gpio.
