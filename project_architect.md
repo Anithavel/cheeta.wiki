@@ -25,15 +25,16 @@
        | Header | Header | Header |
        | ------ | ------ | ------ |
        | common | common_windows, common_images, common_font | common screens
- **Eg** 
-1. admin window 
-1. communication window
-1. display_common_screen_interface
-1. display_device_information_window
-1. display_device_setup
-1. diagonastic_window
-1. load_calibration_window
-1. display_main |
+                                                               -  **Eg** 
+                                                                 1. admin window 
+                                                                 1. communication window
+                                                                 1. display_common_screen_interface
+                                                                 1. display_device_information_window
+                                                                 1. display_device_setup
+                                                                 1. diagonastic_window
+                                                                 1. load_calibration_window
+                                                                 1. display_main |
+
        | Dumper | app_images, app_windows | application related images, application specific screens |
        | excavator | app_images, app_windows | application related images, application specific screens |
        | gtruck | app_images, app_windows | application related images, application specific screens |
