@@ -17,6 +17,7 @@
 1. LCSBsp.
 1. LCSGraphics.
 :::mermaid
+classDiagram
     Creature <|-- Superman
     Creature <|-- Vampire
     Creature <|-- Diavolo
