@@ -6,9 +6,18 @@
 1. Drivers.
 1. FATFS.
 1. LCSApp.
-     - common 1
-     - dumper 2
-     - excavator 3
-     - gtruck 4
-     - loader 5
-     - tripper 6
+     - common 
+     - dumper 
+     - excavator 
+     - gtruck 
+     - loader 
+     - tripper 
+1. LCSAte/gpio.
+1. LCSBoot.
+1. LCSBsp.
+1. LCSGraphics.
+1. LCSUtils.
+1. Middlewares.
+1. Sphinx.
+1. USB_DEVICE.
+1. USB_HOST.
