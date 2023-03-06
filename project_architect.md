@@ -17,6 +17,10 @@
 1. LCSBsp.
 1. LCSGraphics.
     - Display
+       | Header | Header |
+       | common | common_windows,
+                  common_images,
+                  common_font |
     - lv_simulation
     - lvgl_Repository
     - lv_config
