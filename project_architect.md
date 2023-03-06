@@ -15,7 +15,7 @@
 1. LCSAte/gpio.
 1. LCSBoot.
 1. LCSBsp.
-1. LCSGraphics.
+1. LCSGraphics
 :::mermaid
 classDiagram
     Creature <|-- Superman
