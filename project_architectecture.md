@@ -9,7 +9,7 @@
    - App, Target - will update
 1. LCSApp.
      - common 
-       - common settings - storing, validating, FRAM, Read and write of common screen variables
+       - common settings - storing, validating, FRAM, Read and write of common screen variables ( Device setup, Diagnostic, COM, Admin, Device information )
        - Can - Driver file 
        - Cli - C file to test Hardware peripherals through the UART 
        - Display - Drivers 
